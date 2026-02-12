@@ -1,0 +1,52 @@
+body {
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+h1 {
+  font-size: 40px;
+  letter-spacing: 3px;
+}
+
+canvas {
+  border: 3px solid #666;
+  margin-top: 20px;
+  box-shadow: 0 0 30px #000;
+}
+
+.room-ui input {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.room-ui button {
+  padding: 8px 12px;
+  font-size: 16px;
+  background: #00ff88;
+  border: none;
+  cursor: pointer;
+}
+
+.hud {
+  width: 600px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.timer-container {
+  width: 100%;
+  height: 12px;
+  background: #333;
+  margin: 5px 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+#timerBar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  transition: width 1s linear;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blind Maze</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Blind Maze</h1>
+
+<div class="room-ui">
+  <input id="roomInput" placeholder="Room ID">
+  <button onclick="joinRoom()">Join Room</button>
+</div>
+
+<div class="hud">
+  <div id="levelText">Level: 1</div>
+  <div class="timer-container">
+    <div id="timerBar"></div>
+  </div>
+  <div id="timeText">Time: 0</div>
+</div>
+
+<canvas id="gameCanvas" width="600" height="600"></canvas>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
